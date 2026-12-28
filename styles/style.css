@@ -1,0 +1,110 @@
+
+/* ===== MAIN BACKGROUND ===== */
+
+.stApp {
+    background-color: #F7EDF0;
+    color: #263B59;
+}
+
+/* ===== MAIN CONTENT AREA ===== */
+
+section[data-testid="stMain"] {
+    background-color: #F7EDF0;
+}
+
+
+/* ===== BURGUNDY STAR SIDEBAR ===== */
+
+section[data-testid="stSidebar"] > div:first-child {
+    background-color: #4A0D1B !important;
+
+    background-image:
+        radial-gradient(
+            circle,
+            #D989A5 2px,
+            transparent 2.5px
+        ) !important;
+
+    background-size: 34px 34px !important;
+}
+
+/* Sidebar text */
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] span,
+section[data-testid="stSidebar"] div {
+    color: #FCEAF0;
+}
+
+/* Sidebar headings */
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3 {
+    color: #F0B6C9 !important;
+}
+
+/* Sidebar navigation links */
+section[data-testid="stSidebar"] a {
+    color: #FCEAF0 !important;
+}
+
+section[data-testid="stSidebar"] a:hover {
+    background-color: #8E4057 !important;
+    color: white !important;
+}
+
+/* ===== AI CHATBOT THEME ===== */
+
+[data-testid="stChatMessage"] {
+    background-color: #F0DFE5;
+    border: 1px solid #D6B982;
+    border-radius: 14px;
+}
+
+[data-testid="stChatInput"] {
+    background-color: #FFFFFF;
+    border: 2px solid #8E4057;
+    border-radius: 12px;
+}
+
+[data-testid="stChatInput"] textarea {
+    color: #263B59 !important;
+}
+
+/* Chat input placeholder */
+[data-testid="stChatInput"] textarea::placeholder {
+    color: #8E4057 !important;
+}
+
+
+
+/* Import elegant heading font */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap');
+
+/* Main page title */
+h1 {
+    font-family: 'Playfair Display', serif !important;
+    color: #4A0D1B !important;
+    font-weight: 700 !important;
+}
+
+/* Section headings */
+h2 {
+    font-family: 'Playfair Display', serif !important;
+    color: #8E4057 !important;
+    font-weight: 600 !important;
+}
+
+/* Smaller headings */
+h3 {
+    font-family: 'Playfair Display', serif !important;
+    color: #263B59 !important;
+    font-weight: 600 !important;
+}
+
+/* Sidebar headings */
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3 {
+    font-family: 'Playfair Display', serif !important;
+}

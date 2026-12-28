@@ -1,0 +1,7 @@
+streamlit
+pandas
+bcrypt
+plotly
+requests
+openai
+pytest

@@ -1,33 +1,46 @@
 
 """
-load_data.py - Week 10: fill the database. Safe to run again.
+load_data.py - Load all three datasets into the database.
 
-Run it: python load_data.py
+Run it using: python load_data.py
 """
 
 from pathlib import Path
 
 from app_model.db import connect_database
-from app_model.records import count_records, load_csv
+from app_model.records import load_csv
 from app_model.schema import create_user_table
 from app_model.users import migrate_users_file
 
-DATA_FOLDER = Path(__file__).parent / "DATA"
+BASE_FOLDER = Path(__file__).resolve().parent
+DATA_FOLDER = BASE_FOLDER / "DATA"
 
+print("RUNNING THIS FILE:", Path(__file__).resolve())
+print("DATA FOLDER:", DATA_FOLDER)
+print("FILES FOUND:", [f.name for f in DATA_FOLDER.iterdir()])
 
-if __name__ == "__main__":
-    conn = connect_database()
-    create_user_table(conn)
+DATASETS = {
+    "raw.csv": "records",
+    "cybersecurity.csv": "cybersecurity_records",
+    "employee_data.csv": "it_records"
+}
 
-    csv_file = DATA_FOLDER / "raw.csv"
+conn = connect_database()
+create_user_table(conn)
+
+for filename, table in DATASETS.items():
+    csv_file = DATA_FOLDER / filename
 
     if csv_file.exists():
-        load_csv(conn, csv_file)
-        print(f"Loaded {count_records(conn)} rows into the records table.")
+        try:
+            rows = load_csv(conn, csv_file, table)
+            print(f"Loaded {rows} rows from {filename} into {table}.")
+        except Exception as error:
+            print(f"Could not load {filename}: {error}")
     else:
-        print("DATA/raw.csv not found - run fetch_data.py first.")
+        print(f"WARNING: {filename} was not found in DATA.")
 
-    moved = migrate_users_file(conn, DATA_FOLDER / "users.txt")
-    print(f"Moved {moved} user(s) from users.txt into the users table.")
+migrated = migrate_users_file(conn, DATA_FOLDER / "users.txt")
+print(f"Moved {migrated} user(s) into the users table.")
 
-    conn.close()
+conn.close()
