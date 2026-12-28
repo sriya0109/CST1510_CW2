@@ -1,6 +1,6 @@
 # CST1510 Data App
 
-A Streamlit app for exploring technology datasets in three streams: AI and Data Science, Cybersecurity, and IT. Built for CST1510 Coursework 2.
+A Streamlit app for exploring technology datasets in three streams: AI and Data Science, Cybersecurity, and IT. Built(made) for CST1510 Coursework 2.
 
 **Live app:** https://cst1510cw2-rqbtnm2hgshg3m5wto5fyf.streamlit.app/
 
@@ -89,4 +89,4 @@ The tests cover registration, login, password rules, adding and deleting records
 
 ## Acknowledgements
 
-GenAI tools helped with understaning the concepts of python that were used in the code for this program
+GenAI tools helped with understanding and learning about a few unfamiliar concepts of python that were used in the code for this program and other new concepts such as CSS. 
