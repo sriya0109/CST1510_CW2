@@ -2,7 +2,7 @@
 
 A Streamlit app for exploring technology datasets in three streams: AI and Data Science, Cybersecurity, and IT. Built for CST1510 Coursework 2.
 
-**Live app:** [add your Streamlit URL, or delete this line]
+**Live app:** https://cst1510cw2-rqbtnm2hgshg3m5wto5fyf.streamlit.app/
 
 ## Features
 
@@ -14,11 +14,11 @@ A Streamlit app for exploring technology datasets in three streams: AI and Data 
 
 ## Install
 
-You need Python [your version] and Git.
+You need Python 3.14.8 and Git.
 
 ```bash
-git clone [your repository URL]
-cd [your project folder]
+git clone https://github.com/sriya0109/CST1510_CW2
+cd "C:\Users\sriya\OneDrive\Documents\University\Semester-1\CST1510_CW2"
 python -m venv .venv
 ```
 
@@ -75,7 +75,7 @@ requirements.txt     Python packages
 
 - `raw.csv`: COVID-19 country data from https://disease.sh
 - `cybersecurity.csv`: Kaggle, https://www.kaggle.com/datasets/dhrubangtalukdar/cybersecurity-threat-detection-dataset
-- `employee_data.csv`: Kaggle, [dataset link]
+- `employee_data.csv`: Kaggle, https://www.kaggle.com/datasets/abhayayare/employee-data-simulation-it-industry
 
 ## Tests
 
